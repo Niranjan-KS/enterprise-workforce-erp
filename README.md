@@ -52,8 +52,20 @@ flowchart TD
 
 ## Application Screenshots
 
-Approved application screenshots will be
-added here.
+<p align="center">
+  <img src="applyleave.jpeg" width="250" />
+  <img src="attendanceteam.jpeg" width="250" />
+  <img src="leaves.jpeg" width="250" />
+  <img src="attendanceuser.jpeg" width="250" />
+  <img src="dash.jpeg" width="250" />
+  <img src="forgotpass.jpeg" width="250" />
+  <img src="leavehistory.jpeg" width="250" />
+  <img src="login.jpeg" width="250" />
+  <img src="notifications.jpeg" width="250" />
+  <img src="registeremp.jpeg" width="250" />
+  <img src="teamleaves.jpeg" width="250" />
+</p>
+
 
 ## My Contributions
 
